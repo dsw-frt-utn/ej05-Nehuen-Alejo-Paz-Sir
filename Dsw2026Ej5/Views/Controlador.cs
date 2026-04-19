@@ -15,6 +15,8 @@ public class Controlador
         return vehiculos;
     }
 
+    public static List<Vehiculo> Vehiculo = new List<Vehiculo>();
+
     public static (double, double) CalcularConsumos(Dictionary<string, double> vehiculos)
     {
         double consumoElectricos = 0;
