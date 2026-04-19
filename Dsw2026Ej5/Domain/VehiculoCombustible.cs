@@ -28,6 +28,18 @@ public class VehiculoCombustible: Vehiculo
 
     public override double CalcularConsumo(double kilometros)
     {
-        return kilometros * kilometrosPorLitro;
+        double consumo;
+        int esteAnio = DateTime.Now.Year;
+        if (esteAnio - GetAnio() > 5)
+        {
+            consumo = (kilometros / kilometrosPorLitro) + kilometros / 15 * litrosExtra;
+        }
+        else
+        {
+            consumo = kilometros / kilometrosPorLitro;
+        }
+
+
+        return consumo;
     }
 }
